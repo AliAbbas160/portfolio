@@ -21,7 +21,7 @@ const projects = [
     title: "Disaster Management App",
 
     description:
-      "An Android application that provides SOS alerts, emergency contacts, first aid information, and offline disaster preparedness resources.",
+      "An Android application designed to assist users during emergencies with SOS alerts, emergency contacts, first aid guidance, disaster preparedness checklists, and offline accessibility.",
 
     technologies: [
       "Kotlin",
@@ -30,6 +30,27 @@ const projects = [
     ],
 
     github: "https://github.com/AliAbbas160/Offline-Disaster-Kit",
+
+    demo: "",
+  },
+
+  {
+    title: "Weather Forecast App",
+
+    description:
+      "An AI-powered web application built with Python, Streamlit, and Google's Gemini API that provides contextual spiritual guidance based on sacred texts using Generative AI.",
+
+    technologies: [
+      "Kotlin",
+      "XML",
+      "WeatherAPI",
+      "Retrofit",
+      "Coroutines",
+      "RecyclerView",
+      "Material Design",
+  ],
+
+    github: "https://github.com/AliAbbas160/WeatherApp",
 
     demo: "",
   },
