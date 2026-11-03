@@ -1,27 +1,74 @@
+
 const skillCategories = [
   {
     title: "Programming Languages",
-    skills: ["Python", "Java", "JavaScript", "SQL", "C", "C++","Kotlin"],
+    skills: [
+      "Python",
+      "Java",
+      "JavaScript",
+      "SQL",
+      "C",
+      "C++",
+      "Kotlin",
+      "KQL"
+    ],
   },
   {
     title: "Frontend Development",
-    skills: ["React", "HTML", "CSS", "Tailwind CSS","Bootstrap"],
+    skills: [
+      "React",
+      "HTML",
+      "CSS",
+      "Tailwind CSS",
+      "Bootstrap",
+    ],
   },
   {
     title: "Backend Development",
-    skills: ["Flask", "Streamlit"],
+    skills: [
+      "Flask",
+      "Streamlit",
+      "REST APIs",
+    ],
   },
   {
-    title: "Artificial Intelligence",
-    skills: ["Gemini API", "Prompt Engineering", "VADER", "BERT"],
+    title: "Cybersecurity & SIEM",
+    skills: [
+      "Wazuh",
+      "SIEM Monitoring",
+      "Windows Event Logging",
+      "PowerShell Logging",
+      "Custom Detection Rules",
+      "MITRE ATT&CK",
+      "VirtualBox",
+    ],
   },
   {
-    title: "Database",
-    skills: ["MySQL", "MongoDB"],
+    title: "Artificial Intelligence & Data Analytics",
+    skills: [
+      "Gemini API",
+      "Prompt Engineering",
+      "VADER",
+      "BERT",
+      "Tableau",
+      "Power BI",
+    ],
   },
   {
-    title: "Tools/Frameworks",
-    skills: ["Git", "GitHub", "VS Code", "Tableu", "PowerBI", "REST API","Android Studio"],
+    title: "Databases",
+    skills: [
+      "MySQL",
+      "MongoDB",
+    ],
+  },
+  {
+    title: "Tools & Platforms",
+    skills: [
+      "Git",
+      "GitHub",
+      "VS Code",
+      "Android Studio",
+    ],
   },
 ];
 
@@ -36,13 +83,9 @@ function Skills() {
         {/* Heading */}
 
         <div className="text-center mb-16">
-
-          
-
           <h2 className="text-4xl md:text-5xl font-bold text-gray-900">
             My Technical Skills
           </h2>
-
         </div>
 
         {/* Skill Cards */}

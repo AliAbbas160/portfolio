@@ -1,6 +1,29 @@
+
 const projects = [
   {
+    title: "Wazuh SIEM Home Lab",
+
+    description:
+      "Built a SIEM home lab using Wazuh to monitor a Windows endpoint, analyze security events, and detect suspicious activity. Implemented custom detection rules for repeated failed logins and PowerShell Invoke-Expression activity, with MITRE ATT&CK mapping.",
+
+    technologies: [
+      "Wazuh",
+      "SIEM",
+      "Windows 11",
+      "PowerShell",
+      "XML",
+      "MITRE ATT&CK",
+      "VirtualBox",
+    ],
+
+    github: "https://github.com/AliAbbas160/Wazuh-SIEM-Home-Lab",
+
+    demo: "",
+  },
+
+  {
     title: "AI Spiritual Assistant",
+
     description:
       "An AI-powered web application built using Python, Streamlit, and Google's Gemini API. It provides contextual guidance based on sacred texts using Generative AI.",
 
@@ -38,7 +61,7 @@ const projects = [
     title: "Weather Forecast App",
 
     description:
-      "An AI-powered web application built with Python, Streamlit, and Google's Gemini API that provides contextual spiritual guidance based on sacred texts using Generative AI.",
+      "An Android weather application that retrieves weather information using WeatherAPI and displays forecasts through a user-friendly interface.",
 
     technologies: [
       "Kotlin",
@@ -48,7 +71,7 @@ const projects = [
       "Coroutines",
       "RecyclerView",
       "Material Design",
-  ],
+    ],
 
     github: "https://github.com/AliAbbas160/WeatherApp",
 
@@ -67,13 +90,9 @@ function Projects() {
         {/* Heading */}
 
         <div className="text-center mb-16">
-
-          
-
           <h2 className="text-4xl md:text-5xl font-bold text-gray-900">
             Featured Projects
           </h2>
-
         </div>
 
         {/* Project Cards */}

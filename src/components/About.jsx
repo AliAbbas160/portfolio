@@ -1,3 +1,4 @@
+
 function About() {
   return (
     <section
@@ -7,13 +8,9 @@ function About() {
       <div className="max-w-6xl mx-auto px-6">
 
         <div className="text-center mb-16">
-
-          
-
           <h2 className="text-4xl md:text-5xl font-bold text-gray-900">
             Get to know me
           </h2>
-
         </div>
 
         <div className="grid lg:grid-cols-2 gap-14 items-start">
@@ -27,21 +24,26 @@ function About() {
             </h3>
 
             <p className="text-lg text-gray-600 leading-9 mb-6">
-              I am an Information Technology graduate with a passion
-              for Software Engineering, Artificial Intelligence and
-              Full Stack Development.
+              I am an Information Technology graduate with an
+              interest in Cybersecurity, Software Development
+              and Data Analytics. I enjoy exploring technology
+              and understanding how it can be used to solve
+              real-world challenges.
             </p>
 
             <p className="text-lg text-gray-600 leading-9 mb-6">
-              I enjoy building practical applications that solve
-              real-world problems while continuously learning new
-              technologies and improving my development skills.
+              Through academic and personal projects, I have
+              gained hands-on experience in developing
+              applications, working with AI technologies, and
+              building a SIEM home lab using Wazuh to monitor
+              security events and implement custom detection rules.
             </p>
 
             <p className="text-lg text-gray-600 leading-9">
-              My goal is to contribute to meaningful software projects,
-              collaborate with talented teams and grow as a Software
-              Engineer.
+              I am continuously expanding my technical skills,
+              exploring new technologies and looking for
+              opportunities to contribute, learn and grow
+              within a collaborative professional environment.
             </p>
 
           </div>
@@ -72,7 +74,8 @@ function About() {
                 </p>
 
                 <p className="text-gray-600 mt-2">
-                  Software Engineering Opportunities
+                  Entry-Level Cybersecurity, Software Development
+                  and Data Analytics Opportunities
                 </p>
               </div>
 
@@ -88,11 +91,11 @@ function About() {
 
               <div>
                 <p className="font-semibold text-gray-900">
-                  💻 Interests
+                  💻 Key Interests
                 </p>
 
                 <p className="text-gray-600 mt-2">
-                  Python • React • AI • Backend Development
+                  Cybersecurity • SIEM • Python • React • AI • Data Analytics
                 </p>
               </div>
 
