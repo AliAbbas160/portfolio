@@ -76,7 +76,7 @@ function Hero() {
               </a>
 
               <a
-                href="mailto:aliabbas2603@gmail.com"
+                href="mailto:aliabbasgazge@gmail.com"
                 aria-label="Email"
                 className="text-gray-600 hover:text-blue-600 transition"
               >

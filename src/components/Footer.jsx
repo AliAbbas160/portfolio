@@ -9,7 +9,7 @@ function Footer() {
         </h3>
 
         <p className="text-gray-600 mt-2">
-          Software Engineer • Python Developer • AI Enthusiast
+          SOC Analyst • Python Developer • IT
         </p>
 
         <p className="text-gray-400 mt-6">

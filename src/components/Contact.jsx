@@ -14,7 +14,7 @@ function Contact() {
         </h2>
 
         <p className="text-lg text-gray-600 leading-8 max-w-2xl mx-auto mb-12">
-          I'm currently looking for Software Engineering opportunities.
+          I'm currently looking for Cyber Security opportunities.
           If you have an opportunity, project, or simply want to connect,
           I'd love to hear from you.
         </p>
@@ -24,7 +24,7 @@ function Contact() {
         <div className="flex flex-wrap justify-center gap-5 mb-12">
 
           <a
-            href="mailto:aliabbas2603@gmail.com"
+            href="mailto:aliabbasgazge@gmail.com"
             className="bg-blue-600 text-white px-8 py-3 rounded-xl hover:bg-blue-700 transition"
           >
             Email Me
@@ -64,7 +64,7 @@ function Contact() {
           </a>
 
           <a
-            href="mailto:aliabbas2603@gmail.com"
+            href="mailto:aliabbasgazge@gmail.com"
             className="text-gray-600 hover:text-blue-600 transition"
           >
             <FaEnvelope />
